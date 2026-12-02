@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "nom": "The Legend of Zelda",
+    "plataforma": "Nintendo Switch",
+    "genere": "Aventura",
+    "preu": 59.99,
+    "puntuacio": 9.5,
+    "any": 2023,
+    "disponible": true,
+    "descripcio": "Una aventura en un món obert ple de misteris."
+  },
+  {
+    "id": 2,
+    "nom": "EA Sports FC 25",
+    "plataforma": "PlayStation 5",
+    "genere": "Esports",
+    "preu": 69.99,
+    "puntuacio": 8.2,
+    "any": 2024,
+    "disponible": true,
+    "descripcio": "Simulador de futbol amb equips i competicions."
+  },
+  {
+    "id": 3,
+    "nom": "Minecraft",
+    "plataforma": "PC",
+    "genere": "Construcció",
+    "preu": 29.99,
+    "puntuacio": 9.0,
+    "any": 2011,
+    "disponible": false,
+    "descripcio": "Joc de construcció i supervivència en un món obert."
+  },
+  {
+    "id": 4,
+    "nom": "Hogwarts Legacy",
+    "plataforma": "PlayStation 5",
+    "genere": "Rol",
+    "preu": 49.99,
+    "puntuacio": 8.7,
+    "any": 2023,
+    "disponible": true,
+    "descripcio": "Explora el món màgic de Harry Potter."
+  },
+  {
+    "id": 5,
+    "nom": "Gran Turismo 7",
+    "plataforma": "PlayStation 5",
+    "genere": "Carreres",
+    "preu": 39.99,
+    "puntuacio": 8.5,
+    "any": 2022,
+    "disponible": false,
+    "descripcio": "Simulador de conducció amb una gran varietat de vehicles."
+  }
+]
